@@ -1,9 +1,5 @@
 cmake_minimum_required(VERSION 3.22.1)
 
-if (ANDROID_ABI STREQUAL "riscv64")
-    return()
-endif ()
-
 set(WHALE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/src/whale")
 set(WHALE_SOURCES
     "${CMAKE_CURRENT_SOURCE_DIR}/znn_whale.cpp"
